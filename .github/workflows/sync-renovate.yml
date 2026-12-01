@@ -18,7 +18,6 @@ jobs:
           - DataDump
           - DiscordNotifications
           - GlobalNewFiles
-          - ImportDump
           - IncidentReporting
           - ManageWiki
           - MatomoAnalytics
@@ -26,6 +25,7 @@ jobs:
           - PDFEmbed
           - RemovePII
           - RequestCustomDomain
+          - RequestImport
           - RottenLinks
           - ScheduledCacheExpiry
           - WikiDiscover
